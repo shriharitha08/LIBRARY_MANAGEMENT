@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Library Dashboard</title>
+</head>
+<body>
+
+<h1>📚 Library Management System</h1>
+
+<a href="/">Home</a>
+
+<hr>
+
+<h2>Book Records</h2>
+
+<table border="1">
+    <tr>
+        <th>Student</th>
+        <th>Book</th>
+        <th>Category</th>
+        <th>Status</th>
+    </tr>
+
+    {% for row in data %}
+    <tr>
+        <td>{{ row.Student_Name }}</td>
+        <td>{{ row.Book_Title }}</td>
+        <td>{{ row.Category }}</td>
+        <td>{{ row.Status }}</td>
+    </tr>
+    {% endfor %}
+
+</table>
+
+</body>
+</html>
